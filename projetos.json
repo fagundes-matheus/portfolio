@@ -1,0 +1,20 @@
+[
+    {
+        "titulo": "Meu primeiro site",
+        "descricao": "Site desenvolvido utilizando HTML e CSS.",
+        "tecnologia": "HTML e CSS"
+    },
+
+     {
+    "titulo": "Página interativa",
+    "descricao": "Projeto utilizando JavaScript e DOM.",
+    "tecnologia": "JavaScript"
+  },
+
+  {
+    "titulo": "Portfólio Web",
+    "descricao": "Portfólio desenvolvido durante a disciplina.",
+    "tecnologia": "HTML, CSS e JavaScript"
+    }
+]
+

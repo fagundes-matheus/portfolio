@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Matheus Fagundes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <h2>MATHEUS <span>FAGUNDES</span></h2>
+                <ul>
+                    <li><a href="#sobre">Sobre Mim</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#destaque">Destaque</a></li>
+                    <li><a href="#jornada">Minha Jornada</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section id="sobre">
+                <div class="sobre-conteudo">
+
+                    <div class="sobre-texto">
+                        <h2>Sobre Mim</h2>
+
+                        <div class="links-sobre">
+                            <a href="mailto:matheusfagundesjob@hotmail.com"><img src="./images/email.png"
+                                    alt="E-mail"></a>
+                            <a href="https://www.linkedin.com/in/matheusfagundes-aa9b6923b"><img
+                                    src="./images/linkedin.png" alt="linkedin"></a>
+                            <a href="./curriculo.html"><img src="./images/curriculo.png" alt="Currículo"></a>
+                        </div>
+
+                        <h3>Transformando ideias em <span>soluções</span>
+                            através da tecnologia.
+                        </h3>
+                        <p>Sou estudante de Engenharia
+                            de Software e Técnico em
+                            Desenvolvimento de Sistemas </p>
+                        <p>
+                            Tenho interesse em desenvolvimento
+                            web, programação e banco de dados
+                        </p>
+                        <p>
+                            Atualmente, estou ampliando meus
+                            conhecimentos através de projetos
+                            práticos e estudos contínuos</p>
+                    </div>
+
+                    <div class="sobre-foto">
+                        <img src="./images/Eu.png" alt="Foto de Matheus Fagundes">
+                    </div>
+
+                </div>
+            </section>
+
+            <section id="habilidades">
+                <h2>Habilidades</h2>
+                <p class="instrucao-habilidade"> Explore minhas principais habilidades e veja os projetos relacionados a cada uma.</p>
+
+                <ul>
+                    <li class="habilidade"><a href="./pag/html.html"><img src="./images/html.png" alt="HTML"
+                                width="300"><span>HTML</span></a></li>
+
+                    <li class="habilidade"><a href="./pag/css.html"><img src="./images/css.png" alt="CSS"
+                                width="300"><span>CSS</span></a></li>
+                    <li class="habilidade"><a href="./pag/javascript.html"><img src="./images/javascript.png"
+                                alt="JavaScript" width="300"><span>JavaScript</span></a></li>
+                    <li class="habilidade"><a href="./pag/java.html"><img src="./images/java.png" alt="Java"
+                                width="300"><span>Java</span></a></li>
+                    <li class="habilidade"><a href="./pag/banco-de-dados.html"><img
+                                src="./images/banco-de-dados.png" alt="Banco de Dados" width="300"><span>Banco de
+                                Dados</span></a></li>
+                    <li class="habilidade"><a href="./pag/figma.html"><img src="./images/figma.png" alt="Figma"
+                                width="300"><span>Figma</span></a></li>
+                </ul>
+            </section>
+
+            <section id="projetos">
+                <h2>Projetos em destaque</h2>
+
+                <div id="listaProjetos">
+                </div>
+                <p id="erroProjetos"></p>
+            </section>
+
+
+
+
+            <section id="jornada">
+                <h2>Minha Jornada</h2>
+
+                <ul>
+
+                    <li class="jornada-card"><img src="./images/experiencia-profissional.png" alt="COMPUTADOR"
+                            width="300"><span>
+                            <h3>Experiência Profissional</h3>
+                            <p>Minha experiência no mercado de trabalho.</p>
+                        </span>
+                    </li>
+
+                    <li class="jornada-card">
+                        <a href="formacaoprofissonal.html">
+                            <img src="./images/educacao-academica.png" alt="" width="300"><span>
+                                <h3>Formação</h3>
+                                <p>Minha trajetória acadêmica e profissional.</p>
+                            </span>
+                        </a>
+                    </li>
+
+                    <li class="jornada-card"><img src="./images/conquistas-marcos.png" alt="" width="300"><span>
+                            <h3>Marcos</h3>
+                            <p>Momentos e conquistas importantes da minha trajetória.</p>
+                        </span>
+                    </li>
+
+                </ul>
+            </section>
+
+
+            <section id="contato">
+
+
+
+
+                <form method="post" id="formContato">
+
+
+                    <h2>Vamos conversar?</h2>
+
+                    <div class="linhaformulario primeira-linha">
+                        <div class="campo">
+                            <label for="nome">Nome:</label>
+                            <input class="campo-formulario" type="text" id="nome" name="nome">
+                            <small id="erroNome"></small>
+                        </div>
+                        <div class="campo">
+                            <label for="email">Email:</label>
+                            <input class="campo-formulario" type="email" id="email" name="email">
+                            <small id="erroEmail"></small>
+                        </div>
+                    </div>
+
+                    <div class="linhaformulario">
+                        <div class="campo">
+                            <label for="telefone">Telefone:</label>
+                            <input class="campo-formulario" type="tel" id="telefone" name="telefone">
+                            <small id="erroTelefone"></small>
+                        </div>
+                        <div class="campo">
+                            <label for="assunto">Assunto:</label>
+                            <select class="campo-formulario" id="assunto" name="assunto">
+                                <option>PROJETO</option>
+                                <option>ORÇAMENTO</option>
+                                <option>OPORTUNIDADE</option>
+                            </select>
+                        </div>
+                    </div>
+
+
+                    <label for="mensagem">Mensagem:</label>
+                    <div class="campo-mensagem">
+                        <textarea class="campo-formulario" id="mensagem" name="mensagem" rows="5"></textarea>
+                        <small id="erroMensagem"></small>
+                    </div>
+
+
+                    <h3>Preferencia de Contato</h3>
+                    <div class="preferencia-contato">
+                        <input type="radio" id="contato-email" name="preferencia-contato" value="email"><label
+                            for="contato-email">E-mail</label>
+                        <input type="radio" id="contato-telefone" name="preferencia-contato" value="telefone"><label
+                            for="contato-telefone">Telefone</label>
+                        <input type="radio" id="contato-instagram" name="preferencia-contato" value="instagram"><label
+                            for="contato-instagram">Instagram</label>
+                    </div>
+
+                    <h3>Qual serviço você procura?</h3>
+                    <div class="servicos-contato">
+                        <input type="checkbox" name="interesse" value="frontend" id="interesse-frontend"><label
+                            for="interesse-frontend">Front-end</label>
+                        <input type="checkbox" name="interesse" value="backend" id="interesse-backend"><label
+                            for="interesse-backend">Back-end</label>
+                        <input type="checkbox" name="interesse" value="web" id="interesse-web"><label
+                            for="interesse-web">Aplicação Web</label>
+                    </div>
+
+                    <div class="aceite-contato">
+                        <input type="checkbox" id="aceite" name="aceite">
+                        <label for="aceite">Aceito entrar em contato.</label>
+                        <small id="erroAceite"></small>
+                    </div>
+                    <p id="mensagemFormulario"></p>
+
+                    <button type="submit">ENVIAR MENSAGEM</button>
+
+                </form>
+
+            </section>
+
+        </div>
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

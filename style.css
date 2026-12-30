@@ -1,0 +1,358 @@
+.erro {
+    border: 2px solid red;
+}
+
+input[type="checkbox"].erro {
+    outline: 2px solid red;
+}
+
+body {
+    background-color: #080b12;
+    color: #e6edf3;
+    font-family: "Poppins", sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    background-color: #111722;
+    border-bottom: 1px solid #252d3a;
+    padding: 30px;
+    border-bottom: 1px solid #252d3a;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 span{
+    color: #4f7cff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #d1d5db;
+    font-size: 1.3rem;
+    position: relative;
+}
+
+nav ul li a:hover{
+    color: #4f7cff;
+    border-bottom: 2px solid #4f7cff;
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #4f7cff;
+    left: 0;
+    bottom: -6px;
+    transition: width 0.3s;
+}
+
+nav ul li a:hover::after{
+   width: 100%;
+}
+
+
+h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+#profissao {
+    font-size: 1.2rem;
+    margin: 10px;
+}
+
+nav img {
+    width: 50px;
+    height: auto;
+}
+
+section {
+    margin: 60px 0;
+}
+
+section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #4f7cff;
+}
+
+.sobre-conteudo{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.sobre-texto p{
+    font-size: 1.3rem;
+    line-height: 1.6rem;
+    margin-bottom: 25px;
+}
+
+.sobre-texto h3 {
+    font-size: 1.4rem;
+    color: #c9d1d9;
+    font-weight: 500;
+}
+
+.sobre-texto h3 span{
+  color: #4f7cff;
+}
+
+.sobre-foto{
+    background-color: #080b12;
+
+}
+
+.sobre-foto img{
+    width: 300px;
+    border-radius: 15px;
+     box-shadow: 0 0 20px rgba(79, 124, 255, 0.25);
+}
+
+.sobre-texto{
+    flex: 1;
+    max-width: 600px;
+}
+
+.links-sobre{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.links-sobre img{
+    width: 40px;
+    height: 40px; 
+    transition: transform 0.3s;  
+}
+
+.links-sobre a:hover img {
+    transform: scale(1.1);
+}
+
+
+#habilidades ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+#habilidades ul li {
+    background-color: #111722;
+    border: 1px solid;
+    padding: 0;
+    width: 260px;
+    height: 170px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    transition: transform 0.3s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+#habilidades ul li img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#habilidades ul li span {
+    position: absolute;
+    color: #fff;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    z-index: 1;
+}
+
+
+#habilidades ul li::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+}
+
+#habilidades ul li:hover {
+    transform: scale(1.03);
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+#habilidades ul li a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.instrucao-habilidade {
+    color: #eff4fd;
+    font-size: 0.95rem;
+    margin-top: -10px;
+    margin-bottom: 25px;
+}
+
+#jornada ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+#jornada ul li {
+    background-color: #111722;
+    border: 1px solid;
+    padding: 0;
+    width: 280px;
+    height: 170px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+#jornada ul li img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#jornada ul li span {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    z-index: 1;
+    width: 80%;
+}
+
+#jornada ul li h3 {
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+}
+
+#jornada ul li::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#jornada ul li p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+
+#jornada ul li:hover{
+    transform: scale(1.03);
+transition: transform 0.3s;
+}
+
+#formContato{
+    background-color: white;
+    padding: 40px;
+    max-width: 700px;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0, 0, 0.2);
+    color:#1f2937;
+    margin-bottom: 30px;
+}
+
+
+
+#formContato h2{
+    text-align: center;
+}
+
+#formContato p{
+    text-align: center;
+    color: #6b7280;
+}
+
+.campo-formulario {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.linhaformulario{
+    display: flex;
+    gap: 20px;
+}
+
+.campo{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.linhaformulario-primeira-linha{
+margin-bottom: 20px;
+}
+
+.campo-mensagem{
+        height: 120px;
+}
+
+.preferencia-contato{
+    display: flex;
+    gap: 20px;
+}
+
+.servicos-contato{
+    display: flex;
+    gap: 20px;
+}
+
+.aceite-contato{
+    display: flex;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+#formContato button{
+    width: 100%;
+    padding: 14px;
+    background-color: #4f7cff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+#formContato button:hover{
+    background-color: #3f66d8;
+    padding: 16px;
+}
